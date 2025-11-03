@@ -1,0 +1,50 @@
+void main(){
+// 2-a
+
+//int 
+  int degisken1 = 155; 
+  print(degisken1);
+
+//double 
+  double degisken2 = 15.5; 
+  print(degisken2);
+
+//string 
+  String degisken3 = "Kodluyoruz_3"; 
+  print(degisken3);
+
+//dynamic 
+  var degisken4 = "Dynamic değişken";
+  print(degisken4);
+  
+//bool 
+  dynamic degisken5 = 20; 
+  print(degisken5 == 20);
+
+//Char
+  String degisken6= 'k'; 
+  print(degisken6);
+  
+//camelcase,snake_case ve PascalCase 2-b  
+// camelCase
+  var yeniOgrenciNumarasi = 42;
+  print("int değişkeni (camelCase): $yeniOgrenciNumarasi");
+
+
+//snake_case 
+  var yeni_yil= true; 
+  print("bool değişkeni (snake_case): $yeni_yil");
+
+//PascalCase 
+  var yeniYildaYasim = "Yirmi"; 
+  print("dynamic değişkeni (PascalCase): $yeniYildaYasim");
+  
+
+//c 
+  String ad ="Saliha"; 
+  String soyad = "Karaman"; 
+  int yas = 26; 
+  bool resitmi = yas >= 18; 
+  print("Ad: $ad, Soyad: $soyad, Yaş: $yas, Reşit Mi: $resitmi ");
+
+}
